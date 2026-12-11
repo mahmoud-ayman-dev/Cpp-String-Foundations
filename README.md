@@ -24,6 +24,7 @@ Folder numbers are the course problem numbers. Exercises 23–35 were moved here
 | 36 | [36-count-words-in-string](36-count-words-in-string) | Count the words in a string |
 | 37 | [37-split-string-into-words](37-split-string-into-words) | Split a string into words using a delimiter |
 | 38 | [38-trim-string](38-trim-string) | Remove spaces from the left, right, or both sides of a string |
+| 39 | [39-join-string-vector](39-join-string-vector) | Join a vector of strings with a delimiter |
 
 ## Run any exercise
 
