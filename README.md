@@ -23,6 +23,7 @@ Folder numbers are the course problem numbers. Exercises 23–35 were moved here
 | 35 | [35-print-each-word](35-print-each-word) | Print each word of a string on its own line |
 | 36 | [36-count-words-in-string](36-count-words-in-string) | Count the words in a string |
 | 37 | [37-split-string-into-words](37-split-string-into-words) | Split a string into words using a delimiter |
+| 38 | [38-trim-string](38-trim-string) | Remove spaces from the left, right, or both sides of a string |
 
 ## Run any exercise
 
