@@ -25,6 +25,7 @@ Folder numbers are the course problem numbers. Exercises 23–35 were moved here
 | 37 | [37-split-string-into-words](37-split-string-into-words) | Split a string into words using a delimiter |
 | 38 | [38-trim-string](38-trim-string) | Remove spaces from the left, right, or both sides of a string |
 | 39 | [39-join-string-vector](39-join-string-vector) | Join a vector of strings with a delimiter |
+| 40 | [40-join-overload](40-join-overload) | Join strings from a vector or array using overloaded functions |
 
 ## Run any exercise
 
