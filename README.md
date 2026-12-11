@@ -21,6 +21,8 @@ Folder numbers are the course problem numbers. Exercises 23–35 were moved here
 | 33 | [33-count-vowels](33-count-vowels) | Count the vowels in a string |
 | 34 | [34-print-vowels](34-print-vowels) | Print every vowel in a string |
 | 35 | [35-print-each-word](35-print-each-word) | Print each word of a string on its own line |
+| 36 | [36-count-words-in-string](36-count-words-in-string) | Count the words in a string |
+| 37 | [37-split-string-into-words](37-split-string-into-words) | Split a string into words using a delimiter |
 
 ## Run any exercise
 
