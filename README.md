@@ -27,6 +27,7 @@ Folder numbers are the course problem numbers. Exercises 23–35 were moved here
 | 39 | [39-join-string-vector](39-join-string-vector) | Join a vector of strings with a delimiter |
 | 40 | [40-join-overload](40-join-overload) | Join strings from a vector or array using overloaded functions |
 | 41 | [41-reverse-words-in-string](41-reverse-words-in-string) | Reverse the order of words in a string |
+| 42 | [42-replace-word-in-string](42-replace-word-in-string) | Replace every occurrence of a word in a string |
 
 ## Run any exercise
 
