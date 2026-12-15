@@ -30,6 +30,7 @@ Folder numbers are the course problem numbers. Exercises 23–35 were moved here
 | 42 | [42-replace-word-in-string](42-replace-word-in-string) | Replace every occurrence of a word in a string |
 | 43 | [43-replace-word-using-split](43-replace-word-using-split) | Replace a word using split and join, with optional case-insensitive matching |
 | 44 | [44-remove-punctuations](44-remove-punctuations) | Remove punctuation characters from a string |
+| 45 | [45-convert-record-to-line](45-convert-record-to-line) | Convert a client record to one separated line |
 
 ## Run any exercise
 
